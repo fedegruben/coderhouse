@@ -1,0 +1,143 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap);
+
+
+body {
+    font-family: "Montserrat", sans-serif;
+
+}
+
+p {
+    color: #009e25;
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+
+h1 {
+    color: crimson;
+    text-transform:uppercase
+}
+
+header{
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    box-shadow: 0 10px 20px rgba(128, 128, 128, 0.383);
+    align-items: center;
+}
+
+
+header nav ul
+{
+    list-style: none;
+    display: flex;
+    column-gap: 10px;
+    text-transform: uppercase;
+}
+
+header nav ul a
+{
+    text-decoration: none;
+    color: blueviolet;
+    font-size: 600;
+    text-transform: uppercase;
+}
+
+header nav ul .lista .submenu{
+    display: none;
+    position: absolute;
+    top: 20px;
+    left: -10px;
+    padding: 10px;
+    width: 180px;
+    background-color: rgba(245, 245, 220, 0.883);;
+}
+
+header nav ul li:hober .submenu{
+    display: block;
+}
+
+header nav ul .lista .submenu li{
+    margin-bottom: 5px;
+}
+
+header #menu-hamburguesa{
+    display: none;
+}
+
+
+
+main{
+    height: 80vh;
+}
+
+@media (max-width: 900px){
+    header #menu-hamburguesa{
+        display: block;
+    }
+    header nav{
+        display: none;
+    }
+}
+
+main section div img{
+    width: 200px;
+    border: 1px solid black;
+}
+
+main section{
+    height: 100%;
+}
+
+main section div{
+    border: 1px solid black;
+}
+
+.grilla{
+    display: grid;
+    grid-template-columns: 250px 250px 250px;
+    grid-template-rows: 200px 200px;
+    gap: 10px;
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+    align-items: center;
+}
+
+.contenedor-6{
+    align-self: start;
+}
+
+
+footer{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+
+
+@media (max-width: 600px){
+    header #menu-hamburguesa{
+        display: block;
+    }
+    header nav{
+        display: none;
+    }
+
+    .grilla{
+        grid-template-columns: 250px 250px;
+        grid-template-rows: 200px 200px 200px;
+    }
+}
+
+@media (max-width: 480){
+    .grilla{
+        grid-template-columns: 250px 250px;
+        grid-template-rows: repeat(6, 200px);
+    }
+    main{
+        padding: 30px 0;
+        height: 100%;
+    }
+}

@@ -1,0 +1,56 @@
+/*  selector {
+        propiedad: valor;
+
+Tipos de Selector:
+Etiquetas
+Clase
+ID
+Atributo
+
+        } */
+
+/* Estilos Generales */
+
+.parrafo {
+    color: red;
+}
+
+.destacado {
+color: brown;
+}
+
+/* solo 1 por página */
+#parrafo {
+    color: green;
+}
+
+p {
+    color: green;
+}
+
+body p{
+    color: blue;
+}
+
+
+
+/* Herencia, si defino un seccion/ul/body se hereda y se van heredando */
+body {
+    color: blue;
+}
+
+ul {
+    color: rgb(255, 238, 0);
+}
+
+section {
+    color: black;
+}
+
+
+
+/* Secciones especificas */
+
+
+
+/* queries */
